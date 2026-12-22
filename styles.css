@@ -55,3 +55,25 @@
 
 
 
+/* Automatic live website thumbnails */
+.project-art.website-preview {
+    padding: 0;
+    overflow: hidden;
+    background: #18263a;
+    position: relative;
+}
+
+.project-art.website-preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transition: transform .35s ease;
+}
+
+.project:hover .project-art.website-preview img {
+    transform: scale(1.03);
+}
+
+

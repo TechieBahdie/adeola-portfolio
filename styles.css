@@ -55,7 +55,9 @@
 
 
 
-/* Automatic live website thumbnails */
+
+    
+/* Website screenshot thumbnails */
 .project-art.website-preview {
     padding: 0;
     overflow: hidden;
@@ -75,5 +77,4 @@
 .project:hover .project-art.website-preview img {
     transform: scale(1.03);
 }
-
-
+    

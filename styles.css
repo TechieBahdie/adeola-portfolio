@@ -470,3 +470,152 @@
         text-align: center;
     }
 }
+
+
+/* =========================================
+   DESKTOP LAYOUT IMPROVEMENTS
+   ========================================= */
+
+/* Give projects and education their full width */
+.projects.section,
+.credentials.section {
+    display: block;
+    width: 100%;
+}
+
+/* Projects heading */
+.projects .section-heading {
+    margin-bottom: 45px;
+    max-width: 700px;
+}
+
+/* Better desktop project grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    width: 100%;
+}
+
+/* Project cards */
+.projects-grid .project {
+    min-width: 0;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+/* Larger project previews */
+.projects-grid .project-art.website-preview {
+    height: 260px;
+    margin: 14px 0 20px;
+    border-radius: 4px;
+}
+
+.projects-grid .project-info h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.projects-grid .project-info p {
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 520px;
+}
+
+.projects-grid .project-tags span {
+    font-size: 9px;
+    padding: 7px 10px;
+}
+
+.projects-grid .project-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 11px;
+}
+
+/* Education layout */
+.credentials .section-heading {
+    margin-bottom: 35px;
+}
+
+.credentials .credential-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 28px 0;
+    border-top: 1px solid #ffffff20;
+}
+
+.credential-card h3 {
+    font-size: 20px;
+}
+
+.credential-card p {
+    font-size: 13px;
+}
+
+.credential-card span {
+    font-size: 11px;
+}
+
+/* Contact section */
+.contact {
+    width: 100%;
+}
+
+.contact .section-heading {
+    max-width: 750px;
+}
+
+/* Improve desktop spacing */
+@media (min-width: 1100px) {
+    .hero {
+        padding-left: 12vw;
+        padding-right: 12vw;
+        gap: 60px;
+    }
+
+    .projects.section,
+    .credentials.section {
+        padding-left: 12vw;
+        padding-right: 12vw;
+    }
+
+    .projects-grid {
+        gap: 30px;
+    }
+}
+
+/* Tablet */
+@media (max-width: 800px) {
+    .projects-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    .projects-grid .project-art.website-preview {
+        height: 190px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-grid .project-art.website-preview {
+        height: 220px;
+    }
+
+    .credentials .credential-card {
+        display: block;
+    }
+
+    .credential-card span {
+        display: block;
+        margin-top: 12px;
+    }
+}
+
